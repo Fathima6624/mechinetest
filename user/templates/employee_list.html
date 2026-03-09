@@ -1,0 +1,8 @@
+<h2>employee list</h2>
+
+<a href="/add/">Add employee</a>
+<ul>{% for emp in employees %}</ul>
+
+<li>
+    {{emp.name}} - {{ emp.department}}
+</li>
